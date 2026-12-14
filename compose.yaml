@@ -81,7 +81,7 @@ services:
   # Search and filter structured logs by their properties, e.g. ElapsedMs > 500 or StatusCode = 502.
   # Seq is free for individual use; the official image needs the licence accepted explicitly.
   seq:
-    image: datalust/seq:2026.1
+    image: datalust/seq:2026.2.17775
     profiles: ["logs"] # not started by a plain `docker compose up`
     environment:
       ACCEPT_EULA: "Y"
