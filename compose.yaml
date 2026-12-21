@@ -81,7 +81,7 @@ services:
   # Search and filter structured logs by their properties, e.g. ElapsedMs > 500 or StatusCode = 502.
   # Seq is free for individual use; the official image needs the licence accepted explicitly.
   seq:
-    image: datalust/seq:2026.1
+    image: datalust/seq:2026.2.17886
     profiles: ["logs"] # not started by a plain `docker compose up`
     environment:
       ACCEPT_EULA: "Y"
@@ -137,7 +137,7 @@ services:
   # Shared cache (stage 5c). Optional: the API runs without it, using its in-memory cache only.
   # Hands-on exercises: docs/redis-lab.md.
   redis:
-    image: redis:8.10-alpine # the official image, pinned to a minor version like nginx
+    image: redis:8.12-alpine # the official image, pinned to a minor version like nginx
     command:
       - redis-server
       - --maxmemory
